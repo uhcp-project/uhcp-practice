@@ -180,4 +180,4 @@ Schema validation checks the structure of the messages. Assessing how much of th
 
 ## Licensing
 
-The prose in this document is licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The marked JSON blocks are licensed under [MPL 2.0](https://www.mozilla.org/MPL/2.0/). Credit **UHCP Project** for attribution.
+The prose in this document is licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The marked JSON blocks are licensed under [MPL 2.0](https://www.mozilla.org/MPL/2.0/). Credit **Universal Human Cognition Project (UHCP)** for attribution.

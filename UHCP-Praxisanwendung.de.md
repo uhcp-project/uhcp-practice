@@ -180,4 +180,4 @@ Die Schemaprüfung zeigt, ob die Nachrichten strukturell gültig sind. Wie viel 
 
 ## Lizenz
 
-Der Text dieses Dokuments steht unter [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Die gekennzeichneten JSON-Blöcke stehen unter [MPL 2.0](https://www.mozilla.org/MPL/2.0/). Für die Namensnennung verwende **UHCP Project**.
+Der Text dieses Dokuments steht unter [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Die gekennzeichneten JSON-Blöcke stehen unter [MPL 2.0](https://www.mozilla.org/MPL/2.0/). Für die Namensnennung verwende **Universal Human Cognition Project (UHCP)**.
